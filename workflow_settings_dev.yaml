@@ -9,6 +9,7 @@ vars:
   # The staging environment
   staging_project: "gds-bq-processing-dev"
   staging_dataset: "govuk_feedback_processing_stg_s"
+  assertions_dataset: "govuk_feedback_processing_assertions_v"
 
   # The target environment
   target_project: "govuk-user-feedback-dev"
