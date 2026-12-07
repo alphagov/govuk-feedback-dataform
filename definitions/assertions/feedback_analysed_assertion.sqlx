@@ -1,8 +1,8 @@
 config {
   type: "assertion",
   name: "feedback_analysed_assertion",
-  database: dataform.projectConfig.vars.target_project,
-  schema: dataform.projectConfig.vars.target_dataset,
+  database: dataform.projectConfig.vars.staging_project,
+  schema: dataform.projectConfig.vars.assertions_dataset,
   dependencies: ["feedback_analysed"],
   tags: ["data_quality"]
 }

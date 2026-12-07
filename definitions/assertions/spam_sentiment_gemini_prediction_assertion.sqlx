@@ -1,8 +1,8 @@
 config {
   type: "assertion",
   name: "spam_sentiment_gemini_prediction_assertion",
-  database: dataform.projectConfig.vars.target_project,
-  schema: dataform.projectConfig.vars.target_dataset,
+  database: dataform.projectConfig.vars.staging_project,
+  schema: dataform.projectConfig.vars.assertions_dataset,
   dependencies: ["post_gemini_spam_fallback"],
   tags: ["data_quality"]
 }
